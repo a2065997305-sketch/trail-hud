@@ -1,0 +1,17 @@
+{
+  "name": "shanyedaohang-hud",
+  "version": "1.0.0",
+  "description": "山野导航 HUD 越野跑徒步地图",
+  "main": "main.js",
+  "build": {
+    "appId": "com.winter.trailhud",
+    "productName": "山野导航HUD",
+    "files": [
+      "main.js",
+      "www/**/*"
+    ],
+    "win": {
+      "target": "portable"
+    }
+  }
+}

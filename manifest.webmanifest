@@ -1,0 +1,18 @@
+{
+  "name": "山野导航 HUD · 越野跑徒步地图",
+  "short_name": "山野导航",
+  "description": "离线越野跑与徒步导航 HUD，支持 GPX/KML/KMZ 导入、坡度剖面、偏航报警与轨迹记录",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1218",
+  "theme_color": "#0f1218",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230f1218'/%3E%3Cpath d='M80 384 L208 176 L288 288 L344 208 L432 384 Z' fill='%23ff6d00'/%3E%3Ccircle cx='352' cy='136' r='40' fill='%2300e5ff'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
